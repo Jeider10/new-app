@@ -72,6 +72,12 @@
             <version>${org.apache.logging.log4j.version}</version>
         </dependency>
 
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-slf4j-impl</artifactId>
+            <version>${org.apache.logging.log4j.version}</version>
+        </dependency>
+
         <!-- eclipse dependencies -->   <!-- Se deben comentar dependencies eclipse para pruebas de OpenJPA -->
 <!--        <dependency>-->
 <!--            <groupId>org.eclipse.persistence</groupId>-->

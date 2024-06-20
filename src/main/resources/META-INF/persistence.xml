@@ -9,12 +9,14 @@
         <class>com.ejemplo.pruebajpa.Cliente</class>
         <exclude-unlisted-classes>true</exclude-unlisted-classes>
         <properties>
+            <!-- Configuración de conexión a la base de datos -->
             <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
             <property name="javax.persistence.jdbc.url"
                       value="jdbc:mysql://localhost:3306/pruebajpa?zeroDateTimeBehavior=CONVERT_TO_NULL"/>
             <property name="javax.persistence.jdbc.user" value="root"/>
             <property name="javax.persistence.jdbc.password" value=""/>
             <property name="openjpa.Log" value="log4j"/>
+<!--            <property name="openjpa.Log" value="SQL=TRACE"/>-->
         </properties>
     </persistence-unit>
 
