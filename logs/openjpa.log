@@ -1,323 +1,66 @@
-0620 142942,856 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]Setting the following properties from "file:/C:/Repositorios/PERSONAL/new-app/target/classes/META-INF/persistence.xml" into configuration: {javax.persistence.provider=org.apache.openjpa.persistence.PersistenceProviderImpl, openjpa.BrokerFactory=jdbc, javax.persistence.jdbc.url=jdbc:mysql://localhost:3306/pruebajpa?zeroDateTimeBehavior=CONVERT_TO_NULL, javax.persistence.jdbc.user=root, javax.persistence.jdbc.driver=com.mysql.cj.jdbc.Driver, javax.persistence.jdbc.password=, openjpa.Log=log4j, openjpa.Id=pruebaOpenJPA, PersistenceVersion=2.1, openjpa.MetaDataFactory=jpa(Types=com.ejemplo.pruebajpa.Cliente)}
-0620 142942,889 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]org.apache.openjpa.enhance.InstrumentationFactory.getInstrumentation() _inst:null _dynamicallyInstall:true
-0620 142942,893 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]org.apache.openjpa.enhance.InstrumentationFactory.findToolsJar() -- couldn't find default C:\Program Files\Java\jdk1.8.0_202\jre\lib\tools.jar
-0620 142942,893 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]org.apache.openjpa.enhance.InstrumentationFactory.findToolsJar() -- found C:\Program Files\Java\jdk1.8.0_202\lib\tools.jar
-0620 142942,993 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]Setting the following properties from "file:/C:/Repositorios/PERSONAL/new-app/target/classes/META-INF/persistence.xml" into configuration: {javax.persistence.provider=org.apache.openjpa.persistence.PersistenceProviderImpl, javax.persistence.jdbc.url=jdbc:mysql://localhost:3306/pruebajpa?zeroDateTimeBehavior=CONVERT_TO_NULL, javax.persistence.jdbc.user=root, javax.persistence.jdbc.driver=com.mysql.cj.jdbc.Driver, javax.persistence.jdbc.password=, openjpa.Log=log4j, openjpa.Id=pruebaOpenJPA, PersistenceVersion=2.1, openjpa.MetaDataFactory=jpa(Types=com.ejemplo.pruebajpa.Cliente)}
-0620 142943,038 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]No cache marshaller found for id org.apache.openjpa.conf.MetaDataCacheMaintenance.
-0620 142943,105 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]No cache marshaller found for id org.apache.openjpa.conf.MetaDataCacheMaintenance.
-0620 142943,114 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Scanning resource "META-INF/orm.xml" for persistent types.
-0620 142943,118 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]The persistent unit root url is "null"
-0620 142943,119 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]parsePersistentTypeNames() found [com.ejemplo.pruebajpa.Cliente].
-0620 142943,119 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Found 1 classes with metadata in 12 milliseconds.
-0620 142943,123 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Clearing metadata repository "org.apache.openjpa.meta.MetaDataRepository@13b6aecc".
-0620 142943,124 INFO [${serverName}][main][openjpa.Runtime][info][,,,,]OpenJPA dynamically loaded the class enhancer. Any classes that were not enhanced at build time will be enhanced when they are loaded by the JVM.
-0620 142943,126 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]Trying to load javax.validation APIs based on the ValidationMode=AUTO
-0620 142943,128 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]Could not create the optional validation provider. Reason returned: "No available javax.validation APIs"
-0620 142943,153 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]org.apache.openjpa.persistence.PersistenceProviderImpl@623a8092 creating org.apache.openjpa.persistence.EntityManagerFactoryImpl@a1cdc6d for PU pruebaOpenJPA.
-0620 142943,160 INFO [${serverName}][main][openjpa.Runtime][info][,,,,]Starting OpenJPA 3.1.0
-0620 142943,162 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]Properties: javax.persistence.jdbc.driver: com.mysql.cj.jdbc.Driver
-javax.persistence.jdbc.password: ******
-javax.persistence.jdbc.url: jdbc:mysql://localhost:3306/pruebajpa?zeroDateTimeBehavior=CONVERT_TO_NULL
-javax.persistence.jdbc.user: root
-javax.persistence.lock.timeout: 0
-javax.persistence.query.timeout: 0
-javax.persistence.schema-generation.create-source: 0
-javax.persistence.schema-generation.database.action: 0
-javax.persistence.schema-generation.drop-source: 0
-javax.persistence.schema-generation.scripts.action: 0
-javax.persistence.sharedCache.mode: UNSPECIFIED
-javax.persistence.validation.group.pre-persist: javax.validation.groups.Default
-javax.persistence.validation.group.pre-update: javax.validation.groups.Default
-openjpa.AutoClear: 0
-openjpa.AutoDetach: []
-openjpa.BrokerFactory: jdbc
-openjpa.BrokerImpl: default
-openjpa.CacheDistributionPolicy: default
-openjpa.Callbacks: default
-openjpa.ClassResolver: default
-openjpa.Compatibility: default
-openjpa.ConnectionFactoryMode: false
-openjpa.ConnectionRetainMode: 0
-openjpa.DataCache: false
-openjpa.DataCacheManager: default
-openjpa.DataCacheTimeout: -1
-openjpa.DetachState: loaded
-openjpa.DynamicDataStructs: false
-openjpa.DynamicEnhancementAgent: true
-openjpa.EntityManagerFactory: default
-openjpa.FetchBatchSize: -1
-openjpa.FetchGroups: [default]
-openjpa.FlushBeforeQueries: 0
-openjpa.Id: pruebaOpenJPA
-openjpa.IgnoreChanges: false
-openjpa.InitializeEagerly: false
-openjpa.InstrumentationManager: default
-openjpa.InverseManager: false
-openjpa.LifecycleEventManager: default
-openjpa.LockManager: mixed
-openjpa.Log: log4j
-openjpa.ManagedRuntime: auto
-openjpa.MaxFetchDepth: -1
-openjpa.MetaDataFactory: jpa(Types=com.ejemplo.pruebajpa.Cliente)
-openjpa.MetaDataRepository: default
-openjpa.Multithreaded: false
-openjpa.NontransactionalRead: true
-openjpa.NontransactionalWrite: true
-openjpa.Optimistic: true
-openjpa.OptimizeIdCopy: false
-openjpa.OrphanedKeyAction: log
-openjpa.PostLoadOnMerge: false
-openjpa.ProxyManager: default
-openjpa.QueryCache: false
-openjpa.QueryCompilationCache: true
-openjpa.ReadLockLevel: 10
-openjpa.RefreshFromDataCache: false
-openjpa.RestoreState: 1
-openjpa.RetainState: true
-openjpa.RetryClassRegistration: false
-openjpa.RuntimeUnenhancedClasses: 1
-openjpa.SavepointManager: in-mem
-openjpa.Sequence: table
-openjpa.TransactionMode: false
-openjpa.UseTCCLinSelectNew: false
-openjpa.WriteLockLevel: 20
-openjpa.jdbc.DriverDataSource: auto
-openjpa.jdbc.EagerFetchMode: 2
-openjpa.jdbc.FetchDirection: 1000
-openjpa.jdbc.FinderCache: true
-openjpa.jdbc.IdentifierUtil: default
-openjpa.jdbc.LRSSize: 2
-openjpa.jdbc.MappingDefaults: jpa
-openjpa.jdbc.QuerySQLCache: true
-openjpa.jdbc.ResultSetType: 1003
-openjpa.jdbc.SQLFactory: default
-openjpa.jdbc.SchemaFactory: dynamic
-openjpa.jdbc.Schemas: []
-openjpa.jdbc.SubclassFetchMode: 1
-openjpa.jdbc.SynchronizeMappings: null
-openjpa.jdbc.TransactionIsolation: -1
-openjpa.jdbc.UpdateManager: default
-0620 142943,163 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]No cache marshaller found for id org.apache.openjpa.conf.MetaDataCacheMaintenance.
-0620 142943,196 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Using metadata factory "org.apache.openjpa.persistence.jdbc.PersistenceMappingFactory@5f16132a".
-0620 142943,225 INFO [${serverName}][main][openjpa.jdbc.JDBC][info][,,,,]Using dictionary class "org.apache.openjpa.jdbc.sql.MySQLDictionary".
-0620 142943,267 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]createConnectionFactory: connectionFactory not created yet, attempt JNDI lookup...
-0620 142943,268 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]createConnectionFactory: JNDI lookup failed, attempt DataSource properties...
-0620 142943,285 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]createConnectionFactory: DataSource=org.apache.openjpa.jdbc.schema.AutoDriverDataSource@cad498c
-0620 142943,294 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]DataSource connection setAutoCommit to "false"
-0620 142943,800 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]catalogSeparator: .
-catalogTerm: database
-databaseProductName: MySQL
-databaseProductVersion: 5.5.5-10.4.28-MariaDB
-driverName: MySQL Connector/J
-driverVersion: mysql-connector-java-8.0.30 (Revision: 1de2fe873fe26189564c030a343885011412976a)
-extraNameCharacters: #@
-identifierQuoteString: `
-numericFunctions: ABS,ACOS,ASIN,ATAN,ATAN2,BIT_COUNT,CEILING,COS,COT,DEGREES,EXP,FLOOR,LOG,LOG10,MAX,MIN,MOD,PI,POW,POWER,RADIANS,RAND,ROUND,SIN,SQRT,TAN,TRUNCATE
-procedureTerm: PROCEDURE
-schemaTerm: 
-searchStringEscape: \
-sqlKeywords: ACCESSIBLE,ADD,ANALYZE,ASC,BEFORE,CASCADE,CHANGE,CONTINUE,DATABASE,DATABASES,DAY_HOUR,DAY_MICROSECOND,DAY_MINUTE,DAY_SECOND,DELAYED,DESC,DISTINCTROW,DIV,DUAL,ELSEIF,EMPTY,ENCLOSED,ESCAPED,EXIT,EXPLAIN,FIRST_VALUE,FLOAT4,FLOAT8,FORCE,FULLTEXT,GENERATED,GROUPS,HIGH_PRIORITY,HOUR_MICROSECOND,HOUR_MINUTE,HOUR_SECOND,IF,IGNORE,INDEX,INFILE,INT1,INT2,INT3,INT4,INT8,IO_AFTER_GTIDS,IO_BEFORE_GTIDS,ITERATE,JSON_TABLE,KEY,KEYS,KILL,LAG,LAST_VALUE,LEAD,LEAVE,LIMIT,LINEAR,LINES,LOAD,LOCK,LONG,LONGBLOB,LONGTEXT,LOOP,LOW_PRIORITY,MASTER_BIND,MASTER_SSL_VERIFY_SERVER_CERT,MAXVALUE,MEDIUMBLOB,MEDIUMINT,MEDIUMTEXT,MIDDLEINT,MINUTE_MICROSECOND,MINUTE_SECOND,NO_WRITE_TO_BINLOG,NTH_VALUE,NTILE,OPTIMIZE,OPTIMIZER_COSTS,OPTION,OPTIONALLY,OUTFILE,PERSIST,PERSIST_ONLY,PURGE,READ,READ_WRITE,REGEXP,RENAME,REPEAT,REPLACE,REQUIRE,RESIGNAL,RESTRICT,RLIKE,SCHEMA,SCHEMAS,SECOND_MICROSECOND,SEPARATOR,SHOW,SIGNAL,SPATIAL,SQL_BIG_RESULT,SQL_CALC_FOUND_ROWS,SQL_SMALL_RESULT,SSL,STARTING,STORED,STRAIGHT_JOIN,TERMINATED,TINYBLOB,TINYINT,TINYTEXT,UNDO,UNLOCK,UNSIGNED,USAGE,USE,UTC_DATE,UTC_TIME,UTC_TIMESTAMP,VARBINARY,VARCHARACTER,VIRTUAL,WHILE,WRITE,XOR,YEAR_MONTH,ZEROFILL
-stringFunctions: ASCII,BIN,BIT_LENGTH,CHAR,CHARACTER_LENGTH,CHAR_LENGTH,CONCAT,CONCAT_WS,CONV,ELT,EXPORT_SET,FIELD,FIND_IN_SET,HEX,INSERT,INSTR,LCASE,LEFT,LENGTH,LOAD_FILE,LOCATE,LOCATE,LOWER,LPAD,LTRIM,MAKE_SET,MATCH,MID,OCT,OCTET_LENGTH,ORD,POSITION,QUOTE,REPEAT,REPLACE,REVERSE,RIGHT,RPAD,RTRIM,SOUNDEX,SPACE,STRCMP,SUBSTRING,SUBSTRING,SUBSTRING,SUBSTRING,SUBSTRING_INDEX,TRIM,UCASE,UPPER
-systemFunctions: DATABASE,USER,SYSTEM_USER,SESSION_USER,PASSWORD,ENCRYPT,LAST_INSERT_ID,VERSION
-timeDateFunctions: DAYOFWEEK,WEEKDAY,DAYOFMONTH,DAYOFYEAR,MONTH,DAYNAME,MONTHNAME,QUARTER,WEEK,YEAR,HOUR,MINUTE,SECOND,PERIOD_ADD,PERIOD_DIFF,TO_DAYS,FROM_DAYS,DATE_FORMAT,TIME_FORMAT,CURDATE,CURRENT_DATE,CURTIME,CURRENT_TIME,NOW,SYSDATE,CURRENT_TIMESTAMP,UNIX_TIMESTAMP,FROM_UNIXTIME,SEC_TO_TIME,TIME_TO_SEC
-url: jdbc:mysql://localhost:3306/pruebajpa?zeroDateTimeBehavior=CONVERT_TO_NULL
-userName: root@localhost
-defaultTransactionIsolation: 4
-driverMajorVersion: 8
-driverMinorVersion: 0
-maxBinaryLiteralLength: 16777208
-maxCatalogNameLength: 32
-maxCharLiteralLength: 16777208
-maxColumnNameLength: 64
-maxColumnsInGroupBy: 64
-maxColumnsInIndex: 16
-maxColumnsInOrderBy: 64
-maxColumnsInSelect: 256
-maxColumnsInTable: 512
-maxConnections: 0
-maxCursorNameLength: 64
-maxIndexLength: 256
-maxProcedureNameLength: 0
-maxRowSize: 2147483639
-maxSchemaNameLength: 0
-maxStatementLength: 65531
-maxStatements: 0
-maxTableNameLength: 64
-maxTablesInSelect: 256
-maxUserNameLength: 16
-isCatalogAtStart: true
-isReadOnly: false
-nullPlusNonNullIsNull: true
-nullsAreSortedAtEnd: false
-nullsAreSortedAtStart: false
-nullsAreSortedHigh: false
-nullsAreSortedLow: true
-storesLowerCaseIdentifiers: true
-storesLowerCaseQuotedIdentifiers: true
-storesMixedCaseIdentifiers: false
-storesMixedCaseQuotedIdentifiers: false
-storesUpperCaseIdentifiers: false
-storesUpperCaseQuotedIdentifiers: true
-supportsAlterTableWithAddColumn: true
-supportsAlterTableWithDropColumn: true
-supportsANSI92EntryLevelSQL: true
-supportsANSI92FullSQL: false
-supportsANSI92IntermediateSQL: false
-supportsCatalogsInDataManipulation: true
-supportsCatalogsInIndexDefinitions: true
-supportsCatalogsInPrivilegeDefinitions: true
-supportsCatalogsInProcedureCalls: true
-supportsCatalogsInTableDefinitions: true
-supportsColumnAliasing: true
-supportsConvert: false
-supportsCoreSQLGrammar: true
-supportsCorrelatedSubqueries: true
-supportsDataDefinitionAndDataManipulationTransactions: false
-supportsDataManipulationTransactionsOnly: false
-supportsDifferentTableCorrelationNames: true
-supportsExpressionsInOrderBy: true
-supportsExtendedSQLGrammar: false
-supportsFullOuterJoins: false
-supportsGroupBy: true
-supportsGroupByBeyondSelect: true
-supportsGroupByUnrelated: true
-supportsIntegrityEnhancementFacility: false
-supportsLikeEscapeClause: true
-supportsLimitedOuterJoins: true
-supportsMinimumSQLGrammar: true
-supportsMixedCaseIdentifiers: false
-supportsMixedCaseQuotedIdentifiers: false
-supportsMultipleResultSets: true
-supportsMultipleTransactions: true
-supportsNonNullableColumns: true
-supportsOpenCursorsAcrossCommit: false
-supportsOpenCursorsAcrossRollback: false
-supportsOpenStatementsAcrossCommit: false
-supportsOpenStatementsAcrossRollback: false
-supportsOrderByUnrelated: false
-supportsOuterJoins: true
-supportsPositionedDelete: false
-supportsPositionedUpdate: false
-supportsSchemasInDataManipulation: false
-supportsSchemasInIndexDefinitions: false
-supportsSchemasInPrivilegeDefinitions: false
-supportsSchemasInProcedureCalls: false
-supportsSchemasInTableDefinitions: false
-supportsSelectForUpdate: true
-supportsStoredProcedures: true
-supportsSubqueriesInComparisons: true
-supportsSubqueriesInExists: true
-supportsSubqueriesInIns: true
-supportsSubqueriesInQuantifieds: true
-supportsTableCorrelationNames: true
-supportsTransactions: true
-supportsUnion: true
-supportsUnionAll: true
-usesLocalFilePerTable: false
-usesLocalFiles: false
-allProceduresAreCallable: false
-allTablesAreSelectable: false
-dataDefinitionCausesTransactionCommit: true
-dataDefinitionIgnoredInTransactions: false
-doesMaxRowSizeIncludeBlobs: true
-supportsBatchUpdates: true
-0620 142943,804 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]Initial connection autoCommit: false, holdability: 2, TransactionIsolation: 4
-0620 142943,805 INFO [${serverName}][main][openjpa.jdbc.JDBC][info][,,,,]Connected to MySQL version 5.5 using JDBC driver MySQL Connector/J version mysql-connector-java-8.0.30 (Revision: 1de2fe873fe26189564c030a343885011412976a).
-0620 142943,819 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]<t 215082566, conn 2074658615> [14 ms] close
-0620 142943,882 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]Found datasource1: datasource 212683148 from configuration. StoreContext: org.apache.openjpa.kernel.FinalizingBrokerImpl@2d9caaeb
-0620 142943,895 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Scanning resource "META-INF/orm.xml" for persistent types.
-0620 142943,896 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]The persistent unit root url is "null"
-0620 142943,897 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]parsePersistentTypeNames() found [com.ejemplo.pruebajpa.Cliente].
-0620 142943,897 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Found 1 classes with metadata in 2 milliseconds.
-0620 142943,919 DEBUG[${serverName}][main][openjpa.Enhance][trace][,,,,]"com/ejemplo/pruebajpa/Cliente" requires runtime enhancement: true
-0620 142944,000 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Loading metadata for "class com.ejemplo.pruebajpa.Cliente" under mode "[META][QUERY]".
-0620 142944,027 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Parsing class "com.ejemplo.pruebajpa.Cliente".
-0620 142944,028 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Parsing package "com.ejemplo.pruebajpa.Cliente".
-0620 142944,052 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Generating default metadata for type "com.ejemplo.pruebajpa.Cliente".
-0620 142944,053 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Using reflection for metadata generation.
-0620 142944,071 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Set persistence-capable superclass of "com.ejemplo.pruebajpa.Cliente" to "null".
-0620 142944,074 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Resolving metadata for "com.ejemplo.pruebajpa.Cliente@2130357594".
-0620 142944,075 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@2130357594.email".
-0620 142944,089 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@2130357594.id".
-0620 142944,090 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@2130357594.nombre".
-0620 142944,093 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Preparing mapping for "com.ejemplo.pruebajpa.Cliente".
-0620 142944,096 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Resolving mapping for "com.ejemplo.pruebajpa.Cliente@2130357594".
-0620 142944,097 DEBUG[${serverName}][main][openjpa.Enhance][trace][,,,,]Enhancing type "class com.ejemplo.pruebajpa.Cliente" loaded by org.apache.openjpa.lib.util.TemporaryClassLoader@488d1cd7.
-0620 142944,197 DEBUG[${serverName}][main][openjpa.Enhance][trace][,,,,]Enhancement for "com/ejemplo/pruebajpa/Cliente" completed. Class size: [1.182/8.747]
-0620 142944,226 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]org.apache.openjpa.persistence.EntityManagerFactoryImpl@a1cdc6d created EntityManager org.apache.openjpa.persistence.EntityManagerImpl@2d9caaeb.
-0620 142944,229 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Loading metadata for "class com.ejemplo.pruebajpa.Cliente" under mode "[META][QUERY]".
-0620 142944,290 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Parsing class "com.ejemplo.pruebajpa.Cliente".
-0620 142944,291 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Parsing package "com.ejemplo.pruebajpa.Cliente".
-0620 142944,305 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Generating default metadata for type "com.ejemplo.pruebajpa.Cliente".
-0620 142944,317 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Set persistence-capable superclass of "com.ejemplo.pruebajpa.Cliente" to "null".
-0620 142944,318 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Resolving metadata for "com.ejemplo.pruebajpa.Cliente@840083671".
-0620 142944,319 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.email".
-0620 142944,319 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.id".
-0620 142944,320 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.nombre".
-0620 142944,324 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Preparing mapping for "com.ejemplo.pruebajpa.Cliente".
-0620 142944,325 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Processing registered persistence-capable class "class com.ejemplo.pruebajpa.Cliente".
-0620 142944,334 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.id".
-0620 142944,347 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	"id" has mapping strategy "org.apache.openjpa.jdbc.meta.strats.HandlerFieldStrategy".
-0620 142944,348 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.email".
-0620 142944,350 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	"email" has mapping strategy "org.apache.openjpa.jdbc.meta.strats.StringFieldStrategy".
-0620 142944,351 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.nombre".
-0620 142944,351 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	"nombre" has mapping strategy "org.apache.openjpa.jdbc.meta.strats.StringFieldStrategy".
-0620 142944,354 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]"com.ejemplo.pruebajpa.Cliente<discriminator>" has mapping strategy "none".
-0620 142944,356 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]"com.ejemplo.pruebajpa.Cliente<version>" has mapping strategy "none".
-0620 142944,356 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Resolving mapping for "com.ejemplo.pruebajpa.Cliente@840083671".
-0620 142944,357 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]"com.ejemplo.pruebajpa.Cliente" has mapping strategy "full".
-0620 142944,357 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Initializing mapping for "com.ejemplo.pruebajpa.Cliente@840083671".
-0620 142944,358 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.email".
-0620 142944,358 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.id".
-0620 142944,359 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]	Resolving field "com.ejemplo.pruebajpa.Cliente@840083671.nombre".
-0620 142944,408 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]The batch limit is set to 0.
-0620 142944,445 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]<t 215082566, conn 460741164> [1 ms] commit
-0620 142944,447 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]<t 215082566, conn 460741164> [1 ms] close
-0620 142944,451 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente guardado con éxito
-0620 142944,600 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]Query "SELECT c FROM Cliente c" is cached."
-0620 142944,601 DEBUG[${serverName}][main][openjpa.Query][trace][,,,,]Executing query: SELECT c FROM Cliente c
-0620 142944,667 DEBUG[${serverName}][main][openjpa.jdbc.JDBC][trace][,,,,]<t 215082566, conn 1272051933> [0 ms] close
-0620 142944,680 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,680 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,680 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,681 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,683 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,683 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,684 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,684 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,684 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,684 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,685 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,685 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,685 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,686 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,686 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,686 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,687 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,687 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,687 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,688 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,688 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,689 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,689 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,690 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,690 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,691 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,691 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,691 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,692 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,692 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,693 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,693 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,693 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,694 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,694 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,694 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,694 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,694 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,695 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,695 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,695 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
-0620 142944,696 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]org.apache.openjpa.persistence.EntityManagerImpl@2d9caaeb.close() invoked.
-0620 142944,713 DEBUG[${serverName}][main][openjpa.Runtime][trace][,,,,]org.apache.openjpa.persistence.EntityManagerFactoryImpl@a1cdc6d.close() invoked.
-0620 142944,715 DEBUG[${serverName}][main][openjpa.MetaData][trace][,,,,]Clearing metadata repository "org.apache.openjpa.jdbc.meta.MappingRepository@19d481b".
+0620 155245,683 INFO [${serverName}][main][openjpa.Runtime][info][,,,,]OpenJPA dynamically loaded the class enhancer. Any classes that were not enhanced at build time will be enhanced when they are loaded by the JVM.
+0620 155245,734 INFO [${serverName}][main][openjpa.Runtime][info][,,,,]Starting OpenJPA 3.1.0
+0620 155245,786 INFO [${serverName}][main][openjpa.jdbc.JDBC][info][,,,,]Using dictionary class "org.apache.openjpa.jdbc.sql.MySQLDictionary".
+0620 155246,278 INFO [${serverName}][main][openjpa.jdbc.JDBC][info][,,,,]Connected to MySQL version 5.5 using JDBC driver MySQL Connector/J version mysql-connector-java-8.0.30 (Revision: 1de2fe873fe26189564c030a343885011412976a).
+0620 155246,796 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente guardado con éxito
+0620 155247,008 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,009 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,010 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,011 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,013 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,013 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,013 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,013 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,014 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,014 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,014 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,015 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,015 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,015 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,016 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,016 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,017 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,017 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,018 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,018 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,018 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,019 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,019 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,019 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,019 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,020 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,020 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,021 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,021 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,021 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,022 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,023 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,023 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,023 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,023 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,023 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,025 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,025 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,025 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,025 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,026 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,028 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,029 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,029 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,029 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,030 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,030 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,030 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,031 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,031 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,031 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,032 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,033 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,033 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,033 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,034 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,034 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,034 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,035 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,035 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com
+0620 155247,036 INFO [${serverName}][main][com.ejemplo.pruebajpa.App][main][,,,,]Cliente: Juan Perez, Email: juan.perez@example.com

@@ -13,7 +13,7 @@ public class App {
     private static final Logger logger = LogManager.getLogger(App.class);
 
     public static void main(String[] args) {
-        EntityManagerFactory emf = Persistence.createEntityManagerFactory("pruebaOpenJPA");
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("JpaClientViewerServices");
         EntityManager em = emf.createEntityManager();
 
         try {

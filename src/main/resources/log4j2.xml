@@ -5,12 +5,7 @@
     </Properties>
     <Appenders>
         <!-- Console appenders -->
-
         <Console name="ConsoleAppenderOut" target="SYSTEM_OUT">
-            <PatternLayout pattern="%d{MMdd HHmmss,SSS} %-5.5p[${serverName}][%-.15t][%c{5}][%M][%X{sessionId},%X{backEndId},%X{trn},%X{user},%X{ssn}]%m%n%throwable{full}"/>
-        </Console>
-
-        <Console name="ConsoleAppenderErr" target="SYSTEM_Err">
             <PatternLayout pattern="%d{MMdd HHmmss,SSS} %-5.5p[${serverName}][%-.15t][%c{5}][%M][%X{sessionId},%X{backEndId},%X{trn},%X{user},%X{ssn}]%m%n%throwable{full}"/>
         </Console>
 
@@ -22,37 +17,32 @@
 
     <!-- Loggers configuration -->
     <Loggers>
-        <Root level="TRACE">
+        <Root level="INFO">
             <AppenderRef ref="ConsoleAppenderOut"/>
-            <AppenderRef ref="ConsoleAppenderErr"/>
             <AppenderRef ref="FileAppender"/>
         </Root>
 
         <!-- Logger específico para OpenJPA -->
         <Logger name="org.apache.openjpa" level="INFO" additivity="false">
             <AppenderRef ref="ConsoleAppenderOut"/>
-            <AppenderRef ref="ConsoleAppenderErr"/>
             <AppenderRef ref="FileAppender"/>
         </Logger>
 
         <!-- Logger para capturar los logs de inicio de OpenJPA -->
         <Logger name="org.apache.openjpa.Runtime" level="INFO" additivity="false">
             <AppenderRef ref="ConsoleAppenderOut"/>
-            <AppenderRef ref="ConsoleAppenderErr"/>
             <AppenderRef ref="FileAppender"/>
         </Logger>
 
         <!-- Logger para capturar los logs de la clase App de la aplicación de ejemplo -->
         <Logger name="com.ejemplo.pruebajpa.App" level="INFO" additivity="false">
             <AppenderRef ref="ConsoleAppenderOut"/>
-            <AppenderRef ref="ConsoleAppenderErr"/>
             <AppenderRef ref="FileAppender"/>
         </Logger>
 
         <!-- Logger específico para capturar las consultas SQL -->
         <Logger name="openjpa.jdbc.SQL" level="INFO" additivity="false">
             <AppenderRef ref="ConsoleAppenderOut"/>
-            <AppenderRef ref="ConsoleAppenderErr"/>
             <AppenderRef ref="FileAppender"/>
         </Logger>
     </Loggers>
