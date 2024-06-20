@@ -1,4 +1,4 @@
-package com.cloud.example.model;
+package com.cloud.openjpa.model;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -26,7 +26,7 @@ public class App {
         em.getTransaction().commit();
 
         // Consultar entidades Cliente
-        TypedQuery<Cliente> query = em.createQuery("SELECT c FROM Cliente c", Cliente.class);
+        TypedQuery<Cliente> query = em.createQuery("SELECT * FROM pruebajpa.cliente c", Cliente.class);
         List<Cliente> clientes = query.getResultList();
         for (Cliente c : clientes) {
             logger.info("Cliente: " + c.getNombre() + ", Email: " + c.getEmail());

@@ -1,4 +1,4 @@
-package com.cloud.example.model;
+package com.cloud.openjpa.model;
 
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;

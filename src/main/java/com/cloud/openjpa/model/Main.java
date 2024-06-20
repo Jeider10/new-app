@@ -1,4 +1,4 @@
-package com.cloud.example.model;
+package com.cloud.openjpa.model;
 
 public class Main {
     public static void main(String[] args) {
