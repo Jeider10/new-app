@@ -4,7 +4,7 @@
              xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 
     <persistence-unit name="pruebaopenjpa" transaction-type="RESOURCE_LOCAL">
-        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+        <provider>org.apache.openjpa.persistence.PersistenceProviderImpl</provider>
         <class>com.ejemplo.pruebajpa.Cliente</class>
         <exclude-unlisted-classes>true</exclude-unlisted-classes>
         <properties>
@@ -16,4 +16,19 @@
             <property name="openjpa.Log" value="log4j"/>
         </properties>
     </persistence-unit>
+
+    <!-- org.eclipse.persistence.jpa.PersistenceProvider -->
+<!--    <persistence-unit name="pruebaopenjpa" transaction-type="RESOURCE_LOCAL">-->
+<!--        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>-->
+<!--        <class>com.ejemplo.pruebajpa.Cliente</class>-->
+<!--        <exclude-unlisted-classes>true</exclude-unlisted-classes>-->
+<!--        <properties>-->
+<!--            <property name="javax.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>-->
+<!--            <property name="javax.persistence.jdbc.url"-->
+<!--                      value="jdbc:mysql://localhost:3306/pruebajpa?zeroDateTimeBehavior=CONVERT_TO_NULL"/>-->
+<!--            <property name="javax.persistence.jdbc.user" value="root"/>-->
+<!--            <property name="javax.persistence.jdbc.password" value=""/>-->
+<!--            <property name="openjpa.Log" value="log4j"/>-->
+<!--        </properties>-->
+<!--    </persistence-unit>-->
 </persistence>
