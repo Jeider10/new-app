@@ -3,7 +3,8 @@
              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
              xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 
-    <persistence-unit name="pruebaopenjpa" transaction-type="RESOURCE_LOCAL">
+    <!-- openjpa.persistence.jpa.PersistenceProvider -->    <!-- Se debe comentar toda la unidad de persistencia para pruebas de eclipse -->
+    <persistence-unit name="pruebaOpenJPA" transaction-type="RESOURCE_LOCAL">
         <provider>org.apache.openjpa.persistence.PersistenceProviderImpl</provider>
         <class>com.ejemplo.pruebajpa.Cliente</class>
         <exclude-unlisted-classes>true</exclude-unlisted-classes>
@@ -17,8 +18,8 @@
         </properties>
     </persistence-unit>
 
-    <!-- org.eclipse.persistence.jpa.PersistenceProvider -->
-<!--    <persistence-unit name="pruebaopenjpa" transaction-type="RESOURCE_LOCAL">-->
+    <!-- org.eclipse.persistence.jpa.PersistenceProvider -->    <!-- Se debe comentar toda la unidad de persistencia para pruebas de OpenJPA -->
+<!--    <persistence-unit name="pruebaeclipsejpa" transaction-type="RESOURCE_LOCAL">-->
 <!--        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>-->
 <!--        <class>com.ejemplo.pruebajpa.Cliente</class>-->
 <!--        <exclude-unlisted-classes>true</exclude-unlisted-classes>-->

@@ -23,6 +23,8 @@
         <jakarta.persistence.version>2.2.3</jakarta.persistence.version>
         <jakarta.validation.version>2.0.2</jakarta.validation.version>
         <jakarta.annotation.version>1.3.5</jakarta.annotation.version>
+
+        <org.eclipse.persistence.version>2.7.9</org.eclipse.persistence.version>
     </properties>
 
     <dependencies>
@@ -33,7 +35,7 @@
             <version>${mysql-connector-java.version}</version>
         </dependency>
 
-        <!-- OpenJPA dependencies -->
+        <!-- OpenJPA dependencies -->   <!-- Se deben comentar dependencies OpenJPA para pruebas de eclipse jpa -->
         <dependency>
             <groupId>org.apache.openjpa</groupId>
             <artifactId>openjpa</artifactId>
@@ -45,7 +47,7 @@
             <version>${org.apache.openjpa.version}</version>
         </dependency>
 
-        <!-- jakarta dependencies -->
+        <!-- jakarta dependencies -->   <!-- Se deben comentar dependencies jakarta para pruebas de eclipse jpa -->
         <dependency>
             <groupId>jakarta.validation</groupId>
             <artifactId>jakarta.validation-api</artifactId>
@@ -70,12 +72,48 @@
             <version>${org.apache.logging.log4j.version}</version>
         </dependency>
 
-        <!-- JDBC driver for your database, for example, MySQL -->
-        <dependency>
-            <groupId>mysql</groupId>
-            <artifactId>mysql-connector-java</artifactId>
-            <version>${mysql-connector-java.version}</version>
-        </dependency>
+        <!-- eclipse dependencies -->   <!-- Se deben comentar dependencies eclipse para pruebas de OpenJPA -->
+<!--        <dependency>-->
+<!--            <groupId>org.eclipse.persistence</groupId>-->
+<!--            <artifactId>org.eclipse.persistence.core</artifactId>-->
+<!--            <version>${org.eclipse.persistence.version}</version>-->
+<!--        </dependency>-->
+<!--        <dependency>-->
+<!--            <groupId>org.eclipse.persistence</groupId>-->
+<!--            <artifactId>org.eclipse.persistence.antlr</artifactId>-->
+<!--            <version>${org.eclipse.persistence.version}</version>-->
+<!--        </dependency>-->
+<!--        <dependency>-->
+<!--            <groupId>org.eclipse.persistence</groupId>-->
+<!--            <artifactId>org.eclipse.persistence.jpa</artifactId>-->
+<!--            <version>${org.eclipse.persistence.version}</version>-->
+<!--        </dependency>-->
+<!--        <dependency>-->
+<!--            <groupId>org.eclipse.persistence</groupId>-->
+<!--            <artifactId>org.eclipse.persistence.jpa.jpql</artifactId>-->
+<!--            <version>${org.eclipse.persistence.version}</version>-->
+<!--        </dependency>-->
+<!--        <dependency>-->
+<!--            <groupId>org.eclipse.persistence</groupId>-->
+<!--            <artifactId>org.eclipse.persistence.moxy</artifactId>-->
+<!--            <version>${org.eclipse.persistence.version}</version>-->
+<!--        </dependency>-->
+<!--        <dependency>-->
+<!--            <groupId>org.eclipse.persistence</groupId>-->
+<!--            <artifactId>org.eclipse.persistence.jpa.modelgen.processor</artifactId>-->
+<!--            <version>${org.eclipse.persistence.version}</version>-->
+<!--            <scope>provided</scope>-->
+<!--        </dependency>-->
+<!--        <dependency>-->
+<!--            <groupId>org.eclipse.persistence</groupId>-->
+<!--            <artifactId>javax.persistence</artifactId>-->
+<!--            <version>2.2.1</version>-->
+<!--        </dependency>-->
+<!--        <dependency>-->
+<!--            <groupId>org.eclipse.persistence</groupId>-->
+<!--            <artifactId>org.eclipse.persistence.asm</artifactId>-->
+<!--            <version>9.1.0</version>-->
+<!--        </dependency>-->
     </dependencies>
 
     <build>
@@ -97,6 +135,7 @@
                     <mainClass>com.ejemplo.pruebajpa.App</mainClass>
                 </configuration>
             </plugin>
+            <!-- OpenJPA Enhancer Plugin -->    <!-- Se debe comentar plugin OpenJPA Enhancer para pruebas de eclipse -->
             <plugin>
                 <groupId>org.apache.openjpa</groupId>
                 <artifactId>openjpa-maven-plugin</artifactId>
